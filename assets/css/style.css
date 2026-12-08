@@ -733,3 +733,7 @@ a.ccard:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
   *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; }
   .js .reveal { opacity: 1; transform: none; }
 }
+
+/* Home-services grid with only the "Need something else?" card left */
+.hs__grid.hs__grid--single { grid-template-columns: 1fr; }
+.hs__grid--single .hs__item--cta { justify-content: center; }

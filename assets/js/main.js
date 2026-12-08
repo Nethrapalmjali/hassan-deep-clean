@@ -2,7 +2,7 @@
 (() => {
   "use strict";
 
-  const WHATSAPP_NUMBER = "916360292394"; // 063602 92394 with India country code
+  const WHATSAPP_NUMBER = "917676545297"; // 076765 45297 with India country code
   const $ = (sel, root = document) => root.querySelector(sel);
   const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
