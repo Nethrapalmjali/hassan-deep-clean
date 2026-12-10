@@ -1,7 +1,7 @@
 # Hassan Deep Cleaning Services — Website
 
 Static front-end website (HTML + CSS + JS, no backend, no build step).
-All bookings go to WhatsApp **+91 76765 45297** with the customer's details pre-filled.
+All bookings go to WhatsApp **+91 63602 92394** with the customer's details pre-filled.
 
 ## Preview
 Double-click `index.html`, or run a local server for the most accurate result:
@@ -24,7 +24,7 @@ ig/                     original Instagram downloads (not used by the site)
 
 ## Change the WhatsApp number
 - Booking form: `WHATSAPP_NUMBER` at the top of `assets/js/main.js`
-- Buttons/links: search `index.html` for `917676545297` and replace
+- Buttons/links: search `index.html` for `916360292394` and replace
 
 ## Put it online (free)
 Upload the folder (everything except `ig/` and the original `WhatsApp Video ... .mp4` files) to any static host:
